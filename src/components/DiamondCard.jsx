@@ -185,6 +185,7 @@ import { FaStar, FaFire } from "react-icons/fa";
 import { recommendedData } from '../data/Rcm'
 import { productsData } from '../data/hot'
 import { packages } from '../data/diamond'
+import { Link } from "react-router-dom";
 
 const grid = "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5";
 
@@ -201,10 +202,8 @@ const DiamondCard = () => {
           </h2>
           <div className={grid}>
             {recommendedData.map((item, i) => (
-              <div
-                key={i}
-                className="w-full min-h-[110px] flex justify-between rounded-2xl bg-amber-50 border border-amber-300 shadow-2xl hover:shadow-amber-400 hover:shadow-lg transition-all duration-200"
-              >
+              
+              <Link to = "/payment" key={i} className="w-full min-h-[110px] flex justify-between rounded-2xl bg-amber-50 border border-amber-300 shadow-2xl hover:shadow-amber-400 hover:shadow-lg transition-all duration-200">
                 <div className="flex flex-col justify-center pl-4 py-3 min-w-0">
                   <h3 className="font-bold truncate">{item.title}</h3>
                   <p className="text-amber-500 font-bold">{item.price}</p>
@@ -220,7 +219,7 @@ const DiamondCard = () => {
                     <img className="w-full h-full object-contain pr-1 mt-1" src={item.image} alt="" />
                   </div>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </section>
@@ -234,10 +233,7 @@ const DiamondCard = () => {
           </h2>
           <div className={grid}>
             {productsData.map((item, i) => (
-              <div
-                key={i}
-                className="w-full min-h-[90px] flex items-center justify-between px-4 py-2 rounded-2xl bg-red-50 border border-red-200 hover:shadow-red-400 hover:shadow-lg transition-all duration-200"
-              >
+              <Link to = "/payment" key={i} className="w-full min-h-[90px] flex items-center justify-between px-4 py-2 rounded-2xl bg-red-50 border border-red-200 hover:shadow-red-400 hover:shadow-lg transition-all duration-200">
                 <div className="min-w-0">
                   <h3 className="font-bold truncate">{item.title}</h3>
                   <p className="text-gray-400">{item.price}</p>
@@ -245,7 +241,7 @@ const DiamondCard = () => {
                 <div className="w-[60px] h-[65px] shrink-0 rounded-[75%] bg-red-200 hover:bg-red-400 transition-all duration-300">
                   <img className="w-full h-full object-contain pr-1 mt-1" src={item.image} alt="" />
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </section>
@@ -256,10 +252,7 @@ const DiamondCard = () => {
         <section className="mt-5">
           <div className={grid}>
             {packages.map((item, i) => (
-              <div
-                key={i}
-                className="w-full min-h-[70px] flex items-center justify-between px-4 py-2 rounded-xl border border-gray-200 bg-white hover:bg-red-50 hover:shadow-lg transition-all duration-200"
-              >
+              <Link to = "/payment" key={i} className="w-full min-h-[70px] flex items-center justify-between px-4 py-2 rounded-xl border border-gray-200 bg-white hover:bg-red-50 hover:shadow-lg transition-all duration-200">
                 <div className="min-w-0">
                   <h3 className="font-bold truncate">{item.title}</h3>
                   <p className="text-gray-400">{item.price}</p>
@@ -267,7 +260,7 @@ const DiamondCard = () => {
                 <div className="w-[50px] h-[50px] shrink-0">
                   <img className="w-full h-full object-contain" src={item.image} alt="" />
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </section>
