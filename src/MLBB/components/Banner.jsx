@@ -21,13 +21,9 @@ import banner from '../assets/banner.png'
 
 const Banner = () => {
   return (
-    <div className="w-full flex justify-center mt-6 sm:mt-10 px-4 sm:px-0">
-      <div className="w-full sm:w-[90%] lg:w-[80%]">
-        <img
-          className="w-full h-auto max-h-[500px] object-cover block rounded-2xl shadow-2xl"
-          src={banner}
-          alt="banner"
-        />
+    <div className="w-full flex justify-center mt-5 sm:mt-10 px-4 sm:px-0">
+      <div className="w-full sm:w-[90%] lg:w-[80%] mt-15">
+        <img className="w-full h-auto max-h-[500px] object-cover block rounded-2xl shadow-2xl" src={banner} alt="banner"/>
       </div>
     </div>
   )

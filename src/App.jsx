@@ -1,20 +1,29 @@
 import React from 'react'
-import Navbar from './components/Navbar'
+import Navbar from './MLBB/components/Navbar'
 import { Route, Routes } from 'react-router-dom'
-import Home from './pages/Home'
-import Login from './log/Login'
-import Register from './log/Register'
-import Payment from './pages/Payment'
+import Home from './MLBB/pages/Home'
+import Login from './MLBB/log/Login'
+import Register from './MLBB/log/Register'
+import Payment from './MLBB/pages/Payment'
+import Footer from './MLBB/components/Footer'
+import Home1 from './page/Home1'
+import FreeFire from './FF/page/FreeFire'
 
 const App = () => {
   return (
     <div>
+      <Navbar/>
+      
         <Routes>
-          <Route path='/' element={<Home/>}/>
+          
+          <Route path='/' element={<Home1/>}/>
+          <Route path='/home' element={<Home/>}/>
           <Route path='/login' element={<Login/>}/>
           <Route path='/register' element={<Register/>}/>
           <Route path='/payment' element={<Payment/>}/>
+          <Route path='/freefire' element={<FreeFire/>}/>
         </Routes>
+        {/* <Footer/> */}
     </div>
   )
 }

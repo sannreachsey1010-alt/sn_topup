@@ -203,7 +203,7 @@ const DiamondCard = () => {
           <div className={grid}>
             {recommendedData.map((item, i) => (
               
-              <Link to = "/payment" key={i} className="w-full min-h-[110px] flex justify-between rounded-2xl bg-amber-50 border border-amber-300 shadow-2xl hover:shadow-amber-400 hover:shadow-lg transition-all duration-200">
+              <Link to = "/payment" key={i} className="w-full min-h-[110px] flex justify-between rounded-2xl bg-amber-50 border border-amber-300 shadow-2xl hover:-translate-y-0.5 hover:shadow-amber-400 hover:shadow-lg transition-all duration-200">
                 <div className="flex flex-col justify-center pl-4 py-3 min-w-0">
                   <h3 className="font-bold truncate">{item.title}</h3>
                   <p className="text-amber-500 font-bold">{item.price}</p>
@@ -233,7 +233,7 @@ const DiamondCard = () => {
           </h2>
           <div className={grid}>
             {productsData.map((item, i) => (
-              <Link to = "/payment" key={i} className="w-full min-h-[90px] flex items-center justify-between px-4 py-2 rounded-2xl bg-red-50 border border-red-200 hover:shadow-red-400 hover:shadow-lg transition-all duration-200">
+              <Link to = "/payment" key={i} className="w-full min-h-[90px] flex items-center justify-between px-4 py-2 rounded-2xl hover:-translate-y-0.5 bg-red-50 border border-red-200 hover:shadow-red-400 hover:shadow-lg transition-all duration-200">
                 <div className="min-w-0">
                   <h3 className="font-bold truncate">{item.title}</h3>
                   <p className="text-gray-400">{item.price}</p>

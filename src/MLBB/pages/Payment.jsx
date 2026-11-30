@@ -3,17 +3,18 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import khqr from '../assets/khqr.png'
 import { FaArrowLeft } from 'react-icons/fa'
+import { pay } from '../data/pay'
 
 const Payment = () => {
   return (
-    <div className='min-h-screen bg-gray-50 px-4 py-10'>
+    <div className='min-h-screen bg-gray-50 px-4 py-10 mt-15'>
 
       <div className='max-w-xl mx-auto'>
-
-        <Link to='/' className='flex items-center gap-2 text-gray-600 mb-8'>
+          <Link to="/" className='flex items-center gap-2 text-gray-600 mb-8'>
           <FaArrowLeft />
           Back to Home
-        </Link>
+          </Link>
+        
 
         <div className='bg-white rounded-2xl shadow-xl p-8'>
 

@@ -48,16 +48,14 @@ import { Link } from 'react-router-dom'
 
 const Navbar = () => {
   return (
-    <nav className="w-full h-[60px] sm:h-[70px] shadow-2xl flex items-center justify-between px-4 sm:px-8 lg:px-16">
+    <nav className="fixed top-0 w-full h-[60px] sm:h-[70px] shadow-2xl flex items-center justify-between px-4 sm:px-8 lg:px-16 bg-white">
       {/* logo */}
       <Link to="/" className="h-full py-2">
         <img className="h-full w-auto object-contain" src={logo} alt="logo" />
       </Link>
 
       {/* login */}
-      <Link
-        to="/login"
-        className="flex items-center gap-2 px-4 py-2 rounded-2xl bg-black hover:bg-gray-600 text-amber-50 text-sm sm:text-[18px] transition"
+      <Link to="/login" className="flex items-center gap-2 px-4 py-2 rounded-2xl bg-black hover:bg-gray-600 text-amber-50 text-sm sm:text-[18px] transition"
       >
         <CiLogin className="text-xl" />
         Log In
