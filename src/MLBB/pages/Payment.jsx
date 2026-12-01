@@ -7,7 +7,7 @@ import { pay } from '../data/pay'
 
 const Payment = () => {
   return (
-    <div className='min-h-screen bg-gray-50 px-4 py-10 mt-15'>
+    <div className='min-h-screen bg-gray-50 px-4 py-10'>
 
       <div className='max-w-xl mx-auto'>
           <Link to="/" className='flex items-center gap-2 text-gray-600 mb-8'>

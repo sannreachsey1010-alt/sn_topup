@@ -7,12 +7,12 @@ import Register from './MLBB/log/Register'
 import Payment from './MLBB/pages/Payment'
 import Footer from './MLBB/components/Footer'
 import Home1 from './page/Home1'
-import FreeFire from './FF/page/FreeFire'
+import FreeFire from './FF/page/FreeFireHome'
 
 const App = () => {
   return (
     <div>
-      <Navbar/>
+      {/* <Navbar/> */}
       
         <Routes>
           

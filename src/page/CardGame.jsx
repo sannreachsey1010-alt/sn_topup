@@ -9,7 +9,7 @@ const CardGame = () => {
   return (
     <div>
         <div className='w-full h-auto flex justify-center'>
-            <div className='w-[90%] md:w-[85%] h-auto mb-5'>
+            <div className='w-[80%] md:w-[82%] h-auto mb-5'>
                 {/* title */}
                 <div className='w-full h-[100px]'>
                     <div className='w-full h-[60%] flex items-center'>
