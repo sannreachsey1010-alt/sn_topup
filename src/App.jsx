@@ -8,6 +8,9 @@ import Payment from './MLBB/pages/Payment'
 import Footer from './MLBB/components/Footer'
 import Home1 from './page/Home1'
 import FreeFire from './FF/page/FreeFireHome'
+import CardGame from './page/CardGame'
+import Header from './page/Header'
+import GameAcc from './page/GameAcc'
 
 const App = () => {
   return (
@@ -22,6 +25,8 @@ const App = () => {
           <Route path='/register' element={<Register/>}/>
           <Route path='/payment' element={<Payment/>}/>
           <Route path='/freefire' element={<FreeFire/>}/>
+          <Route path='/cardgame' element={<CardGame/>}/>
+          <Route path='/gameacc' element={<GameAcc/>}/>
         </Routes>
         {/* <Footer/> */}
     </div>

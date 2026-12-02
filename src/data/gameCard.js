@@ -7,7 +7,7 @@ export const cardgame = [
     id: 1,
     img : mlbb,
     title: "MOBILE LEGEND",
-    link: "/home",
+    link: "/home",  
     },
     {
     id: 2,

@@ -88,9 +88,12 @@ export default function Footer() {
 
         {/* Left Side - Brand */}
         <div>
-          <Link to="/" className="mb-8 inline-block lg:ml-9"> 
-          <img src={logo} alt="SN Topup" className="h-20 w-[72px] object-contain"/> 
-          </Link>
+          {/* <Link to="/" >  */}
+          <a href="/"className="mb-8 inline-block lg:ml-9">
+          <img src={logo} alt="SN Topup" className="h-20 w-[72px] object-contain"/>
+          </a>
+           
+          {/* </Link> */}
           
 
           <p className="mb-7 text-[17px] text-black">

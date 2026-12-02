@@ -48,18 +48,27 @@ import { Link } from 'react-router-dom'
 
 const Navbar = () => {
   return (
-    <nav className="fixed top-0 w-full h-[60px] sm:h-[70px] shadow-2xl flex items-center justify-between px-4 sm:px-8 lg:px-16 bg-white">
+    <nav className="fixed top-0 w-full h-[60px] sm:h-[70px] shadow-2xl flex items-center justify-between  bg-white">
       {/* logo */}
-      <Link to="/" className="h-full py-2">
-        <img className="h-full w-auto object-contain" src={logo} alt="logo" />
+      <div className='w-[30%] h-full flex justify-center '>
+        <Link to="/" className="h-full w-auto">
+          <img className="h-full w-[100px] object-cover" src={logo} alt="logo" />
+        </Link>
+      </div>
+      {/*  */}
+      <div className='w-[40%] h-full'>
+
+      </div>
+      {/* login */}
+      <div className='w-[30%] h-full flex justify-center items-center'>
+      <Link to="/login" className="flex items-center gap-2 w-[150px] h-[45px] justify-center rounded-xl bg-black hover:bg-gray-600 text-amber-50 text-sm sm:text-[18px] transition">
+        <CiLogin className="text-xl" />
+        <h1 className='mr-1'>Log In</h1>
       </Link>
+      </div>
+      
 
       {/* login */}
-      <Link to="/login" className="flex items-center gap-2 px-4 py-2 rounded-2xl bg-black hover:bg-gray-600 text-amber-50 text-sm sm:text-[18px] transition"
-      >
-        <CiLogin className="text-xl" />
-        Log In
-      </Link>
     </nav>
   )
 }
