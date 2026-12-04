@@ -11,6 +11,7 @@ import FreeFire from './FF/page/FreeFireHome'
 import CardGame from './page/CardGame'
 import Header from './page/Header'
 import GameAcc from './page/GameAcc'
+import DetailAcc from './page/DetailAcc'
 
 const App = () => {
   return (
@@ -27,6 +28,7 @@ const App = () => {
           <Route path='/freefire' element={<FreeFire/>}/>
           <Route path='/cardgame' element={<CardGame/>}/>
           <Route path='/gameacc' element={<GameAcc/>}/>
+          <Route path='/detailacc' element={<DetailAcc/>}/>
         </Routes>
         {/* <Footer/> */}
     </div>
